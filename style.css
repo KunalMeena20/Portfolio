@@ -1,0 +1,378 @@
+*{
+    margin: 0;
+    font-family: Poppins, sans-serif;
+    color: #ededed;
+    letter-spacing: 1px;
+}
+
+body {
+    margin: 2rem 10rem 0rem 10rem;
+    background-color: #081b29;
+}
+
+.header {
+    height: 3rem;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.nav {
+    height: 2rem;
+    width: 32rem;
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+
+.logo {
+    height: 2rem;
+    width: 3rem;
+    background: url(/images/logo.png);
+    background-size: cover;
+}
+
+.nav a {
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.nav a:hover {
+    color: #00abf0;
+    transform: scale(1.05);
+}
+
+.main {
+    display: flex;
+    width: 100%;
+    height: 50rem;
+}
+
+.about-me{
+    height: 30rem;
+    width: 50%;
+    align-self: center;
+    padding-right: 2rem;
+}
+
+.about-me h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+}
+
+.about-me h2{
+    color: #00abf0;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.about-me p {
+    font-size: 1rem;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+
+.btn {
+    width: 9.375rem;
+    height: 3.125rem;
+    background: transparent;
+    border: 0.125rem solid #00abf0;
+    border-radius: 0.5rem;
+    font-size: 1.1875rem;
+    color: #00abf0;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #00abf0;
+    color: #081b29;
+    transition-timing-function: ease-in;
+    transition-duration: 250ms;
+}
+
+.img-cnt {
+    height: 50rem;
+    width: 50%;
+    border-radius: 50%;
+}
+
+img{
+    height: 100%;
+    width: 100%;
+    border-radius: 50%;
+    opacity: 0.85;
+}
+
+.footer {
+    height: 3rem;
+    width: 100%;
+    display: flex;
+}
+
+.icon-cnt {
+    height: 2.5rem;
+    width: 2.5rem;
+    font-size: 1.2rem;
+    margin-right: 2rem;
+    border: 0.15rem solid #00abf0;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.networks{
+    align-self: center;
+}
+
+.main-abt {
+    margin: 2rem 0rem 2rem 0rem;
+    height: 42rem;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.edu-cnt {
+    height: 100%;
+    width: 40rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    
+}
+
+.edu-txt {
+    color: #00abf0;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.skill-txt {
+    color: #00abf0;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.skill-cnt {
+    height: 100%;
+    width: 40rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.abt-box {
+    height: 8rem;
+    width: 36rem;
+    padding: 1.5rem;
+    border: 0.1rem solid #00abf0;
+}
+
+.abt-box:hover{
+    box-shadow: 10px 5px 5px #00abf0;
+}
+
+.abt-box-year {
+    color: #00abf0;
+    
+}
+
+.line{
+    border: 0.1rem solid #ededed;
+    height: 37rem;
+    position: relative;
+    top: 3rem;
+    margin: 2rem;
+}
+
+.dots{
+    height: 0.5rem;
+    width: 0.5rem;
+    border: 0.2rem solid #00abf0;
+    border-radius: 50%;
+    background-color: #00abf0;
+    z-index: 1;
+    
+}
+
+.dot-1 {
+    position: relative;
+    top: 5.5rem;
+    left: 6.01rem;
+}
+
+.dot-2 {
+    position: relative;
+    top: 18.5rem;
+    left: 4.55rem;
+}
+
+.dot-3 {
+    position: relative;
+    top: 31.5rem;
+    left: 3.1rem;
+}
+
+.footer-2 {
+    position: absolute;
+    bottom: 2rem;
+    display: flex;
+    height: 2.5rem;
+    right: 42%;
+    
+}
+
+
+.h1-cont {
+    display: inline;
+    font-size: 3.5rem;
+    font-weight: 700;
+    position: relative;
+    left: 40%;
+    top: 4rem;
+}
+
+.me-txt {
+    color: #00abf0;
+}
+
+.form-cnt{
+    height: 25rem;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    top: 8rem;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    align-content: space-evenly;
+}
+
+.form-cnt input {
+    height: 4rem;
+    width: 40rem;
+    border-radius: 0.5rem;
+    border: 0.125rem solid #00abf0;
+    background: transparent;
+    padding-left: 2rem;
+}
+
+.form-cnt textarea{
+    height: 15rem;
+    width: 35rem;
+    border-radius: 0.5rem;
+    border: 0.125rem solid #00abf0;
+    background: transparent;
+    position: relative;
+    top: 0.5rem;
+    padding-left: 2rem;
+    padding-top: 2rem;
+}
+
+.form-cnt button{
+    width: 13rem;
+    height: 3.5rem;
+    background: transparent;
+    border: 0.125rem solid #00abf0;
+    border-radius: 0.5rem;
+    font-size: 1.1875rem;
+    color: #00abf0;
+    font-weight: 600;
+    cursor: pointer;
+    position: relative;
+    left: 10rem;
+    top: 0.5rem;
+}
+
+.form-cnt button:hover{
+    background-color: #00abf0;
+    color: #081b29;
+    transition-timing-function: ease-in;
+    transition-duration: 250ms;
+}
+
+.main-msg{
+    height: 20rem;
+    width: 50rem;
+    position: absolute;
+    text-align: center;
+    left: 30%;
+    top: 30%;
+    line-height: 4rem;
+}
+
+.main-msg h2 {
+    color: #00abf0;
+}
+
+.main-msg form button {
+    width: 13rem;
+    height: 3.5rem;
+    background: transparent;
+    border: 0.125rem solid #00abf0;
+    border-radius: 0.5rem;
+    font-size: 1.1875rem;
+    color: #00abf0;
+    font-weight: 600;
+    cursor: pointer;
+    position: relative;
+    top: 1rem;
+}
+
+.main-msg form button:hover{
+    background-color: #00abf0;
+    color: #081b29;
+    transition-timing-function: ease-in;
+    transition-duration: 250ms;
+   
+}
+
+.main-proj {
+    height: 53rem;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.main-proj h1 {
+    position: absolute;
+    text-align: center;
+        font-size: 3.5rem;
+    font-weight: 700;}
+
+.form-proj-cnt {
+    height: 45rem;
+    width: 60rem;
+    align-self: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    position: relative;
+    top: 3rem;
+}
+
+.btn-proj{
+    height: 20rem;
+    width: 25rem;
+    align-self: center;
+    margin: 1rem 1rem 1rem 1rem;
+    border: 0.2rem solid #00abf0;
+    border-radius: 1rem;
+    font-size: 1.1875rem;
+    color: #00abf0;
+    font-weight: 600;
+    cursor: pointer;   
+    background: transparent;
+}
+
+.btn-proj:hover{
+    background-color: #00abf0;
+    color: #081b29;
+    transition-timing-function: ease-in;
+    transition-duration: 250ms;   
+}
+
